@@ -14,6 +14,7 @@ Looking for a **student / junior position** in software development or data anal
 - **Restaurant Management System**: Java/OOP system for handling orders, deliveries and more
 - **FoodHub**: information system design: Use Case and class diagrams, Access tables and queries
 - **Database Design**: relational database (ERD) implemented in MS Access with SQL queries
+- **[Set Cover](https://github.com/ritaser732-creator/set-cover)**: Python solver for an NP-hard optimization problem: greedy + local search with simulated annealing (team project)
 
 ### 🏅 Certifications
 - [SQL (Basic) – HackerRank](https://www.hackerrank.com/certificates/fbede37cfef8)
